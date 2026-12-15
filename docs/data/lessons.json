@@ -515,5 +515,60 @@
    "word": "files/chapter-11/11.3-a-world-of-sinusoidal-models-worksheet.docx",
    "pdf": "files/chapter-11/11.3-a-world-of-sinusoidal-models-worksheet.pdf"
   }
+ },
+ {
+  "code": "12.1",
+  "chapter": 12,
+  "section": 1,
+  "title": "Limits and Derivatives",
+  "files": {
+   "slides": "files/chapter-12/12.1-limits-and-derivatives-slides.pptx",
+   "word": "files/chapter-12/12.1-limits-and-derivatives-worksheet.docx",
+   "pdf": "files/chapter-12/12.1-limits-and-derivatives-worksheet.pdf"
+  }
+ },
+ {
+  "code": "12.2",
+  "chapter": 12,
+  "section": 2,
+  "title": "Equations of Tangent and Normal",
+  "files": {
+   "slides": "files/chapter-12/12.2-equations-of-tangent-and-normal-slides.pptx",
+   "word": "files/chapter-12/12.2-equations-of-tangent-and-normal-worksheet.docx",
+   "pdf": "files/chapter-12/12.2-equations-of-tangent-and-normal-worksheet.pdf"
+  }
+ },
+ {
+  "code": "12.3",
+  "chapter": 12,
+  "section": 3,
+  "title": "Maximum and Minimum Points and Optimization",
+  "files": {
+   "slides": "files/chapter-12/12.3-maximum-and-minimum-points-and-optimization-slides.pptx",
+   "word": "files/chapter-12/12.3-maximum-and-minimum-points-and-optimization-worksheet.docx",
+   "pdf": "files/chapter-12/12.3-maximum-and-minimum-points-and-optimization-worksheet.pdf"
+  }
+ },
+ {
+  "code": "13.1",
+  "chapter": 13,
+  "section": 1,
+  "title": "Finding Areas",
+  "files": {
+   "slides": "files/chapter-13/13.1-finding-areas-slides.pptx",
+   "word": "files/chapter-13/13.1-finding-areas-worksheet.docx",
+   "pdf": "files/chapter-13/13.1-finding-areas-worksheet.pdf"
+  }
+ },
+ {
+  "code": "13.2",
+  "chapter": 13,
+  "section": 2,
+  "title": "Integration - the Reverse Process of Differentiation",
+  "files": {
+   "slides": "files/chapter-13/13.2-integration-the-reverse-process-of-differentiation-slides.pptx",
+   "word": "files/chapter-13/13.2-integration-the-reverse-process-of-differentiation-worksheet.docx",
+   "pdf": "files/chapter-13/13.2-integration-the-reverse-process-of-differentiation-worksheet.pdf"
+  }
  }
 ]
