@@ -6,6 +6,46 @@
  "topicReview": [
   {
    "topic": "num",
+   "title": "Sequences and Series \u00b7 Review booklet",
+   "url": "files/topic-review/num/review-booklet-01-sequences-and-series.pdf"
+  },
+  {
+   "topic": "fn",
+   "title": "Functions and Models \u00b7 Review booklet",
+   "url": "files/topic-review/fn/review-booklet-02-functions-and-models.pdf"
+  },
+  {
+   "topic": "geo",
+   "title": "Equations of Straight Lines \u00b7 Review booklet",
+   "url": "files/topic-review/geo/review-booklet-03-equations-of-straight-lines.pdf"
+  },
+  {
+   "topic": "geo",
+   "title": "Trigonometry \u00b7 Review booklet",
+   "url": "files/topic-review/geo/review-booklet-04-trigonometry.pdf"
+  },
+  {
+   "topic": "geo",
+   "title": "3D Geometry and Voronoi Diagrams \u00b7 Review booklet",
+   "url": "files/topic-review/geo/review-booklet-05-3d-geometry-and-voronoi-diagrams.pdf"
+  },
+  {
+   "topic": "stat",
+   "title": "Statistics and Probability \u00b7 Review booklet",
+   "url": "files/topic-review/stat/review-booklet-06-statistics-and-probability.pdf"
+  },
+  {
+   "topic": "calc",
+   "title": "Differentiation \u00b7 Review booklet",
+   "url": "files/topic-review/calc/review-booklet-07-differentiation.pdf"
+  },
+  {
+   "topic": "calc",
+   "title": "Integration and Calculus Review \u00b7 Review booklet",
+   "url": "files/topic-review/calc/review-booklet-08-integration-and-calculus-review.pdf"
+  },
+  {
+   "topic": "num",
    "title": "Systems of Linear Equations",
    "url": "files/topic-review/num/systems-of-linear-equations.pdf"
   },
