@@ -6,208 +6,43 @@
  "topicReview": [
   {
    "topic": "num",
-   "title": "Sequences and Series \u00b7 Review booklet",
+   "title": "Sequences and Series",
    "url": "files/topic-review/num/review-booklet-01-sequences-and-series.pdf"
   },
   {
    "topic": "fn",
-   "title": "Functions and Models \u00b7 Review booklet",
+   "title": "Functions and Models",
    "url": "files/topic-review/fn/review-booklet-02-functions-and-models.pdf"
   },
   {
    "topic": "geo",
-   "title": "Equations of Straight Lines \u00b7 Review booklet",
+   "title": "Equations of Straight Lines",
    "url": "files/topic-review/geo/review-booklet-03-equations-of-straight-lines.pdf"
   },
   {
    "topic": "geo",
-   "title": "Trigonometry \u00b7 Review booklet",
+   "title": "Trigonometry",
    "url": "files/topic-review/geo/review-booklet-04-trigonometry.pdf"
   },
   {
    "topic": "geo",
-   "title": "3D Geometry and Voronoi Diagrams \u00b7 Review booklet",
+   "title": "3D Geometry and Voronoi Diagrams",
    "url": "files/topic-review/geo/review-booklet-05-3d-geometry-and-voronoi-diagrams.pdf"
   },
   {
    "topic": "stat",
-   "title": "Statistics and Probability \u00b7 Review booklet",
+   "title": "Statistics and Probability",
    "url": "files/topic-review/stat/review-booklet-06-statistics-and-probability.pdf"
   },
   {
    "topic": "calc",
-   "title": "Differentiation \u00b7 Review booklet",
+   "title": "Differentiation",
    "url": "files/topic-review/calc/review-booklet-07-differentiation.pdf"
   },
   {
    "topic": "calc",
-   "title": "Integration and Calculus Review \u00b7 Review booklet",
+   "title": "Integration and Calculus Review",
    "url": "files/topic-review/calc/review-booklet-08-integration-and-calculus-review.pdf"
-  },
-  {
-   "topic": "num",
-   "title": "Systems of Linear Equations",
-   "url": "files/topic-review/num/systems-of-linear-equations.pdf"
-  },
-  {
-   "topic": "num",
-   "title": "Financial Mathematics",
-   "url": "files/topic-review/num/financial-mathematics.pdf"
-  },
-  {
-   "topic": "num",
-   "title": "Sequences and Series",
-   "url": "files/topic-review/num/sequences-and-series.pdf"
-  },
-  {
-   "topic": "num",
-   "title": "Number Skills",
-   "url": "files/topic-review/num/number-skills.pdf"
-  },
-  {
-   "topic": "num",
-   "title": "Straight Line Equations",
-   "url": "files/topic-review/num/straight-line-equations.pdf"
-  },
-  {
-   "topic": "fn",
-   "title": "Cubic Functions",
-   "url": "files/topic-review/fn/cubic-functions.pdf"
-  },
-  {
-   "topic": "fn",
-   "title": "Quadratic Functions",
-   "url": "files/topic-review/fn/quadratic-functions.pdf"
-  },
-  {
-   "topic": "fn",
-   "title": "Direct and Inverse Variation",
-   "url": "files/topic-review/fn/direct-and-inverse-variation.pdf"
-  },
-  {
-   "topic": "fn",
-   "title": "Exponential Functions",
-   "url": "files/topic-review/fn/exponential-functions.pdf"
-  },
-  {
-   "topic": "fn",
-   "title": "Logarithmic Equations",
-   "url": "files/topic-review/fn/logarithmic-equations.pdf"
-  },
-  {
-   "topic": "fn",
-   "title": "Linear Equations",
-   "url": "files/topic-review/fn/linear-equations.pdf"
-  },
-  {
-   "topic": "fn",
-   "title": "Sinusoidal Functions",
-   "url": "files/topic-review/fn/sinusoidal-functions.pdf"
-  },
-  {
-   "topic": "fn",
-   "title": "Other Functions",
-   "url": "files/topic-review/fn/other-functions.pdf"
-  },
-  {
-   "topic": "fn",
-   "title": "Inverse Functions",
-   "url": "files/topic-review/fn/inverse-functions.pdf"
-  },
-  {
-   "topic": "geo",
-   "title": "Geometry of 3D Shapes",
-   "url": "files/topic-review/geo/geometry-of-3d-shapes.pdf"
-  },
-  {
-   "topic": "geo",
-   "title": "Triangle Geometry",
-   "url": "files/topic-review/geo/triangle-geometry.pdf"
-  },
-  {
-   "topic": "geo",
-   "title": "Voronoi Diagrams",
-   "url": "files/topic-review/geo/voronoi-diagrams.pdf"
-  },
-  {
-   "topic": "geo",
-   "title": "Circle Geometry",
-   "url": "files/topic-review/geo/circle-geometry.pdf"
-  },
-  {
-   "topic": "geo",
-   "title": "Mixed Geometry",
-   "url": "files/topic-review/geo/mixed-geometry.pdf"
-  },
-  {
-   "topic": "stat",
-   "title": "Descriptive Statistics",
-   "url": "files/topic-review/stat/descriptive-statistics.pdf"
-  },
-  {
-   "topic": "stat",
-   "title": "Normal Distribution",
-   "url": "files/topic-review/stat/normal-distribution.pdf"
-  },
-  {
-   "topic": "stat",
-   "title": "Binomial Distribution",
-   "url": "files/topic-review/stat/binomial-distribution.pdf"
-  },
-  {
-   "topic": "stat",
-   "title": "Probability",
-   "url": "files/topic-review/stat/probability.pdf"
-  },
-  {
-   "topic": "stat",
-   "title": "Discrete Probability Distributions",
-   "url": "files/topic-review/stat/discrete-probability-distributions.pdf"
-  },
-  {
-   "topic": "stat",
-   "title": "Linear Regression",
-   "url": "files/topic-review/stat/linear-regression.pdf"
-  },
-  {
-   "topic": "stat",
-   "title": "Chi-Squared Tests",
-   "url": "files/topic-review/stat/chi-squared-tests.pdf"
-  },
-  {
-   "topic": "stat",
-   "title": "Spearman's Rank",
-   "url": "files/topic-review/stat/spearman-s-rank.pdf"
-  },
-  {
-   "topic": "stat",
-   "title": "T-tests",
-   "url": "files/topic-review/stat/t-tests.pdf"
-  },
-  {
-   "topic": "calc",
-   "title": "The Trapezoidal Rule",
-   "url": "files/topic-review/calc/the-trapezoidal-rule.pdf"
-  },
-  {
-   "topic": "calc",
-   "title": "Differentiation",
-   "url": "files/topic-review/calc/differentiation.pdf"
-  },
-  {
-   "topic": "calc",
-   "title": "Optimization",
-   "url": "files/topic-review/calc/optimization.pdf"
-  },
-  {
-   "topic": "calc",
-   "title": "Integration and Areas",
-   "url": "files/topic-review/calc/integration-and-areas.pdf"
-  },
-  {
-   "topic": "calc",
-   "title": "Anti-Differentiation",
-   "url": "files/topic-review/calc/anti-differentiation.pdf"
   }
  ],
  "sampleIAs": []
