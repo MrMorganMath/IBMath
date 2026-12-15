@@ -97,5 +97,423 @@
    "word": "files/chapter-2/2.3-3d-geometry-solids-surface-area-and-volume-worksheet.docx",
    "pdf": "files/chapter-2/2.3-3d-geometry-solids-surface-area-and-volume-worksheet.pdf"
   }
+ },
+ {
+  "code": "3.1",
+  "chapter": 3,
+  "section": 1,
+  "title": "Collecting and Describing Univariate Data",
+  "files": {
+   "slides": "files/chapter-3/3.1-collecting-and-describing-univariate-data-slides.pptx",
+   "word": "files/chapter-3/3.1-collecting-and-describing-univariate-data-worksheet.docx",
+   "pdf": "files/chapter-3/3.1-collecting-and-describing-univariate-data-worksheet.pdf"
+  }
+ },
+ {
+  "code": "3.2",
+  "chapter": 3,
+  "section": 2,
+  "title": "Sampling Techniques",
+  "files": {
+   "slides": "files/chapter-3/3.2-sampling-techniques-slides.pptx",
+   "word": "files/chapter-3/3.2-sampling-techniques-worksheet.docx",
+   "pdf": "files/chapter-3/3.2-sampling-techniques-worksheet.pdf"
+  }
+ },
+ {
+  "code": "3.3",
+  "chapter": 3,
+  "section": 3,
+  "title": "Histograms, Cumulative Frequency and Box Plots",
+  "files": {
+   "slides": "files/chapter-3/3.3-histograms-cumulative-frequency-and-box-plots-slides.pptx",
+   "word": "files/chapter-3/3.3-histograms-cumulative-frequency-and-box-plots-worksheet.docx",
+   "pdf": "files/chapter-3/3.3-histograms-cumulative-frequency-and-box-plots-worksheet.pdf"
+  }
+ },
+ {
+  "code": "3.4",
+  "chapter": 3,
+  "section": 4,
+  "title": "Bivariate Data and Scatter Diagrams",
+  "files": {
+   "slides": "files/chapter-3/3.4-bivariate-data-and-scatter-diagrams-slides.pptx",
+   "word": "files/chapter-3/3.4-bivariate-data-and-scatter-diagrams-worksheet.docx",
+   "pdf": "files/chapter-3/3.4-bivariate-data-and-scatter-diagrams-worksheet.pdf"
+  }
+ },
+ {
+  "code": "4.1",
+  "chapter": 4,
+  "section": 1,
+  "title": "Coordinates, Distance and Midpoint",
+  "files": {
+   "slides": "files/chapter-4/4.1-coordinates-distance-and-midpoint-slides.pptx",
+   "word": "files/chapter-4/4.1-coordinates-distance-and-midpoint-worksheet.docx",
+   "pdf": "files/chapter-4/4.1-coordinates-distance-and-midpoint-worksheet.pdf"
+  }
+ },
+ {
+  "code": "4.2",
+  "chapter": 4,
+  "section": 2,
+  "title": "Gradient",
+  "files": {
+   "slides": "files/chapter-4/4.2-gradient-slides.pptx",
+   "word": "files/chapter-4/4.2-gradient-worksheet.docx",
+   "pdf": "files/chapter-4/4.2-gradient-worksheet.pdf"
+  }
+ },
+ {
+  "code": "4.3",
+  "chapter": 4,
+  "section": 3,
+  "title": "Equations of Straight Lines",
+  "files": {
+   "slides": "files/chapter-4/4.3-equations-of-straight-lines-slides.pptx",
+   "word": "files/chapter-4/4.3-equations-of-straight-lines-worksheet.docx",
+   "pdf": "files/chapter-4/4.3-equations-of-straight-lines-worksheet.pdf"
+  }
+ },
+ {
+  "code": "4.4",
+  "chapter": 4,
+  "section": 4,
+  "title": "Parallel and Perpendicular Lines",
+  "files": {
+   "slides": "files/chapter-4/4.4-parallel-and-perpendicular-lines-slides.pptx",
+   "word": "files/chapter-4/4.4-parallel-and-perpendicular-lines-worksheet.docx",
+   "pdf": "files/chapter-4/4.4-parallel-and-perpendicular-lines-worksheet.pdf"
+  }
+ },
+ {
+  "code": "4.5",
+  "chapter": 4,
+  "section": 5,
+  "title": "Voronoi Diagrams",
+  "files": {
+   "slides": "files/chapter-4/4.5-voronoi-diagrams-slides.pptx",
+   "word": "files/chapter-4/4.5-voronoi-diagrams-worksheet.docx",
+   "pdf": "files/chapter-4/4.5-voronoi-diagrams-worksheet.pdf"
+  }
+ },
+ {
+  "code": "5.1",
+  "chapter": 5,
+  "section": 1,
+  "title": "Functions",
+  "files": {
+   "slides": "files/chapter-5/5.1-functions-slides.pptx",
+   "word": "files/chapter-5/5.1-functions-worksheet.docx",
+   "pdf": "files/chapter-5/5.1-functions-worksheet.pdf"
+  }
+ },
+ {
+  "code": "5.2",
+  "chapter": 5,
+  "section": 2,
+  "title": "Linear Models",
+  "files": {
+   "slides": "files/chapter-5/5.2-linear-models-slides.pptx",
+   "word": "files/chapter-5/5.2-linear-models-worksheet.docx",
+   "pdf": "files/chapter-5/5.2-linear-models-worksheet.pdf"
+  }
+ },
+ {
+  "code": "5.3",
+  "chapter": 5,
+  "section": 3,
+  "title": "Arithmetic Sequences",
+  "files": {
+   "slides": "files/chapter-5/5.3-arithmetic-sequences-slides.pptx",
+   "word": "files/chapter-5/5.3-arithmetic-sequences-worksheet.docx",
+   "pdf": "files/chapter-5/5.3-arithmetic-sequences-worksheet.pdf"
+  }
+ },
+ {
+  "code": "5.4",
+  "chapter": 5,
+  "section": 4,
+  "title": "Modelling with Linear Functions",
+  "files": {
+   "slides": "files/chapter-5/5.4-modelling-with-linear-functions-slides.pptx",
+   "word": "files/chapter-5/5.4-modelling-with-linear-functions-worksheet.docx",
+   "pdf": "files/chapter-5/5.4-modelling-with-linear-functions-worksheet.pdf"
+  }
+ },
+ {
+  "code": "6.1",
+  "chapter": 6,
+  "section": 1,
+  "title": "Measuring Correlation",
+  "files": {
+   "slides": "files/chapter-6/6.1-measuring-correlation-slides.pptx",
+   "word": "files/chapter-6/6.1-measuring-correlation-worksheet.docx",
+   "pdf": "files/chapter-6/6.1-measuring-correlation-worksheet.pdf"
+  }
+ },
+ {
+  "code": "6.2",
+  "chapter": 6,
+  "section": 2,
+  "title": "The Line of Best Fit",
+  "files": {
+   "slides": "files/chapter-6/6.2-the-line-of-best-fit-slides.pptx",
+   "word": "files/chapter-6/6.2-the-line-of-best-fit-worksheet.docx",
+   "pdf": "files/chapter-6/6.2-the-line-of-best-fit-worksheet.pdf"
+  }
+ },
+ {
+  "code": "6.3",
+  "chapter": 6,
+  "section": 3,
+  "title": "Interpreting the Regression Line",
+  "files": {
+   "slides": "files/chapter-6/6.3-interpreting-the-regression-line-slides.pptx",
+   "word": "files/chapter-6/6.3-interpreting-the-regression-line-worksheet.docx",
+   "pdf": "files/chapter-6/6.3-interpreting-the-regression-line-worksheet.pdf"
+  }
+ },
+ {
+  "code": "7.1",
+  "chapter": 7,
+  "section": 1,
+  "title": "Theoretical and Experimental Probability",
+  "files": {
+   "slides": "files/chapter-7/7.1-theoretical-and-experimental-probability-slides.pptx",
+   "word": "files/chapter-7/7.1-theoretical-and-experimental-probability-worksheet.docx",
+   "pdf": "files/chapter-7/7.1-theoretical-and-experimental-probability-worksheet.pdf"
+  }
+ },
+ {
+  "code": "7.2",
+  "chapter": 7,
+  "section": 2,
+  "title": "Representing Combined Probabilities with Diagrams",
+  "files": {
+   "slides": "files/chapter-7/7.2-representing-combined-probabilities-with-diagrams-slides.pptx",
+   "word": "files/chapter-7/7.2-representing-combined-probabilities-with-diagrams-worksheet.docx",
+   "pdf": "files/chapter-7/7.2-representing-combined-probabilities-with-diagrams-worksheet.pdf"
+  }
+ },
+ {
+  "code": "7.3",
+  "chapter": 7,
+  "section": 3,
+  "title": "Combined Probabilities with Diagrams and Formulae",
+  "files": {
+   "slides": "files/chapter-7/7.3-combined-probabilities-with-diagrams-and-formulae-slides.pptx",
+   "word": "files/chapter-7/7.3-combined-probabilities-with-diagrams-and-formulae-worksheet.docx",
+   "pdf": "files/chapter-7/7.3-combined-probabilities-with-diagrams-and-formulae-worksheet.pdf"
+  }
+ },
+ {
+  "code": "7.4",
+  "chapter": 7,
+  "section": 4,
+  "title": "Complete, Concise and Consistent Representations",
+  "files": {
+   "slides": "files/chapter-7/7.4-complete-concise-and-consistent-representations-slides.pptx",
+   "word": "files/chapter-7/7.4-complete-concise-and-consistent-representations-worksheet.docx",
+   "pdf": "files/chapter-7/7.4-complete-concise-and-consistent-representations-worksheet.pdf"
+  }
+ },
+ {
+  "code": "7.5",
+  "chapter": 7,
+  "section": 5,
+  "title": "Random Variables and Probability Distributions",
+  "files": {
+   "slides": "files/chapter-7/7.5-random-variables-and-probability-distributions-slides.pptx",
+   "word": "files/chapter-7/7.5-random-variables-and-probability-distributions-worksheet.docx",
+   "pdf": "files/chapter-7/7.5-random-variables-and-probability-distributions-worksheet.pdf"
+  }
+ },
+ {
+  "code": "7.6",
+  "chapter": 7,
+  "section": 6,
+  "title": "Modelling the Number of Successes in a Fixed Number of Trials",
+  "files": {
+   "slides": "files/chapter-7/7.6-modelling-the-number-of-successes-in-a-fixed-number-of-trials-slides.pptx",
+   "word": "files/chapter-7/7.6-modelling-the-number-of-successes-in-a-fixed-number-of-trials-worksheet.docx",
+   "pdf": "files/chapter-7/7.6-modelling-the-number-of-successes-in-a-fixed-number-of-trials-worksheet.pdf"
+  }
+ },
+ {
+  "code": "7.7",
+  "chapter": 7,
+  "section": 7,
+  "title": "Modelling Measurements that are Distributed Randomly",
+  "files": {
+   "slides": "files/chapter-7/7.7-modelling-measurements-that-are-distributed-randomly-slides.pptx",
+   "word": "files/chapter-7/7.7-modelling-measurements-that-are-distributed-randomly-worksheet.docx",
+   "pdf": "files/chapter-7/7.7-modelling-measurements-that-are-distributed-randomly-worksheet.pdf"
+  }
+ },
+ {
+  "code": "8.1",
+  "chapter": 8,
+  "section": 1,
+  "title": "Spearman's Rank Correlation Coefficient",
+  "files": {
+   "slides": "files/chapter-8/8.1-spearman-s-rank-correlation-coefficient-slides.pptx",
+   "word": "files/chapter-8/8.1-spearman-s-rank-correlation-coefficient-worksheet.docx",
+   "pdf": "files/chapter-8/8.1-spearman-s-rank-correlation-coefficient-worksheet.pdf"
+  }
+ },
+ {
+  "code": "8.2",
+  "chapter": 8,
+  "section": 2,
+  "title": "\u03c7\u00b2 Test for Independence",
+  "files": {
+   "slides": "files/chapter-8/8.2-test-for-independence-slides.pptx",
+   "word": "files/chapter-8/8.2-test-for-independence-worksheet.docx",
+   "pdf": "files/chapter-8/8.2-test-for-independence-worksheet.pdf"
+  }
+ },
+ {
+  "code": "8.3",
+  "chapter": 8,
+  "section": 3,
+  "title": "\u03c7\u00b2 Goodness of Fit Test",
+  "files": {
+   "slides": "files/chapter-8/8.3-goodness-of-fit-test-slides.pptx",
+   "word": "files/chapter-8/8.3-goodness-of-fit-test-worksheet.docx",
+   "pdf": "files/chapter-8/8.3-goodness-of-fit-test-worksheet.pdf"
+  }
+ },
+ {
+  "code": "8.4",
+  "chapter": 8,
+  "section": 4,
+  "title": "The t-test",
+  "files": {
+   "slides": "files/chapter-8/8.4-the-t-test-slides.pptx",
+   "word": "files/chapter-8/8.4-the-t-test-worksheet.docx",
+   "pdf": "files/chapter-8/8.4-the-t-test-worksheet.pdf"
+  }
+ },
+ {
+  "code": "9.1",
+  "chapter": 9,
+  "section": 1,
+  "title": "Quadratic Models",
+  "files": {
+   "slides": "files/chapter-9/9.1-quadratic-models-slides.pptx",
+   "word": "files/chapter-9/9.1-quadratic-models-worksheet.docx",
+   "pdf": "files/chapter-9/9.1-quadratic-models-worksheet.pdf"
+  }
+ },
+ {
+  "code": "9.2",
+  "chapter": 9,
+  "section": 2,
+  "title": "Problems Involving Quadratics",
+  "files": {
+   "slides": "files/chapter-9/9.2-problems-involving-quadratics-slides.pptx",
+   "word": "files/chapter-9/9.2-problems-involving-quadratics-worksheet.docx",
+   "pdf": "files/chapter-9/9.2-problems-involving-quadratics-worksheet.pdf"
+  }
+ },
+ {
+  "code": "9.3",
+  "chapter": 9,
+  "section": 3,
+  "title": "Cubic Models, Power Functions and Direct and Inverse Variation",
+  "files": {
+   "slides": "files/chapter-9/9.3-cubic-models-power-functions-and-direct-and-inverse-variation-slides.pptx",
+   "word": "files/chapter-9/9.3-cubic-models-power-functions-and-direct-and-inverse-variation-worksheet.docx",
+   "pdf": "files/chapter-9/9.3-cubic-models-power-functions-and-direct-and-inverse-variation-worksheet.pdf"
+  }
+ },
+ {
+  "code": "9.4",
+  "chapter": 9,
+  "section": 4,
+  "title": "Optimization",
+  "files": {
+   "slides": "files/chapter-9/9.4-optimization-slides.pptx",
+   "word": "files/chapter-9/9.4-optimization-worksheet.docx",
+   "pdf": "files/chapter-9/9.4-optimization-worksheet.pdf"
+  }
+ },
+ {
+  "code": "10.1",
+  "chapter": 10,
+  "section": 1,
+  "title": "Geometric Sequences and Series",
+  "files": {
+   "slides": "files/chapter-10/10.1-geometric-sequences-and-series-slides.pptx",
+   "word": "files/chapter-10/10.1-geometric-sequences-and-series-worksheet.docx",
+   "pdf": "files/chapter-10/10.1-geometric-sequences-and-series-worksheet.pdf"
+  }
+ },
+ {
+  "code": "10.2",
+  "chapter": 10,
+  "section": 2,
+  "title": "Compound Interest, Annuities, Amortization",
+  "files": {
+   "slides": "files/chapter-10/10.2-compound-interest-annuities-amortization-slides.pptx",
+   "word": "files/chapter-10/10.2-compound-interest-annuities-amortization-worksheet.docx",
+   "pdf": "files/chapter-10/10.2-compound-interest-annuities-amortization-worksheet.pdf"
+  }
+ },
+ {
+  "code": "10.3",
+  "chapter": 10,
+  "section": 3,
+  "title": "Exponential Models",
+  "files": {
+   "slides": "files/chapter-10/10.3-exponential-models-slides.pptx",
+   "word": "files/chapter-10/10.3-exponential-models-worksheet.docx",
+   "pdf": "files/chapter-10/10.3-exponential-models-worksheet.pdf"
+  }
+ },
+ {
+  "code": "10.4",
+  "chapter": 10,
+  "section": 4,
+  "title": "Exponential Equations and Logarithms",
+  "files": {
+   "slides": "files/chapter-10/10.4-exponential-equations-and-logarithms-slides.pptx",
+   "word": "files/chapter-10/10.4-exponential-equations-and-logarithms-worksheet.docx",
+   "pdf": "files/chapter-10/10.4-exponential-equations-and-logarithms-worksheet.pdf"
+  }
+ },
+ {
+  "code": "11.1",
+  "chapter": 11,
+  "section": 1,
+  "title": "An Introduction to Periodic Functions",
+  "files": {
+   "slides": "files/chapter-11/11.1-an-introduction-to-periodic-functions-slides.pptx",
+   "word": "files/chapter-11/11.1-an-introduction-to-periodic-functions-worksheet.docx",
+   "pdf": "files/chapter-11/11.1-an-introduction-to-periodic-functions-worksheet.pdf"
+  }
+ },
+ {
+  "code": "11.2",
+  "chapter": 11,
+  "section": 2,
+  "title": "An Infinity of Sinusoidal Functions",
+  "files": {
+   "slides": "files/chapter-11/11.2-an-infinity-of-sinusoidal-functions-slides.pptx",
+   "word": "files/chapter-11/11.2-an-infinity-of-sinusoidal-functions-worksheet.docx",
+   "pdf": "files/chapter-11/11.2-an-infinity-of-sinusoidal-functions-worksheet.pdf"
+  }
+ },
+ {
+  "code": "11.3",
+  "chapter": 11,
+  "section": 3,
+  "title": "A World of Sinusoidal Models",
+  "files": {
+   "slides": "files/chapter-11/11.3-a-world-of-sinusoidal-models-slides.pptx",
+   "word": "files/chapter-11/11.3-a-world-of-sinusoidal-models-worksheet.docx",
+   "pdf": "files/chapter-11/11.3-a-world-of-sinusoidal-models-worksheet.pdf"
+  }
  }
 ]
