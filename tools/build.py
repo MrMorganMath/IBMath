@@ -25,6 +25,11 @@ for f in sorted(src.glob('chapter-*/*')):
         shutil.copyfile(f, dest)
     l = lessons.setdefault(code, {'code': code, 'chapter': int(ch), 'section': int(sec), 'title': title, 'files': {}})
     l['files'][kinds[(part, ext)]] = f'files/chapter-{ch}/{name}'
+links_file = site / 'data' / 'google-slides.json'
+links = json.loads(links_file.read_text()) if links_file.exists() else {}
+for code, url in links.items():
+    if code in lessons and url.startswith('https://docs.google.com/presentation/'):
+        lessons[code]['files']['googleSlides'] = url
 data = sorted(lessons.values(), key=lambda l: (l['chapter'], l['section']))
 (site / 'data').mkdir(parents=True, exist_ok=True)
 (site / 'data' / 'lessons.json').write_text(json.dumps(data, indent=1))
