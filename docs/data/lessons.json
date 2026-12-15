@@ -1,0 +1,101 @@
+[
+ {
+  "code": "1.1",
+  "chapter": 1,
+  "section": 1,
+  "title": "Measurements and Estimates",
+  "files": {
+   "slides": "files/chapter-1/1.1-measurements-and-estimates-slides.pptx",
+   "word": "files/chapter-1/1.1-measurements-and-estimates-worksheet.docx",
+   "pdf": "files/chapter-1/1.1-measurements-and-estimates-worksheet.pdf"
+  }
+ },
+ {
+  "code": "1.2",
+  "chapter": 1,
+  "section": 2,
+  "title": "Significant Figures and Rounding",
+  "files": {
+   "slides": "files/chapter-1/1.2-significant-figures-and-rounding-slides.pptx",
+   "word": "files/chapter-1/1.2-significant-figures-and-rounding-worksheet.docx",
+   "pdf": "files/chapter-1/1.2-significant-figures-and-rounding-worksheet.pdf"
+  }
+ },
+ {
+  "code": "1.3",
+  "chapter": 1,
+  "section": 3,
+  "title": "Bounds and Percentage Error",
+  "files": {
+   "slides": "files/chapter-1/1.3-bounds-and-percentage-error-slides.pptx",
+   "word": "files/chapter-1/1.3-bounds-and-percentage-error-worksheet.docx",
+   "pdf": "files/chapter-1/1.3-bounds-and-percentage-error-worksheet.pdf"
+  }
+ },
+ {
+  "code": "1.4",
+  "chapter": 1,
+  "section": 4,
+  "title": "Standard Form",
+  "files": {
+   "slides": "files/chapter-1/1.4-standard-form-slides.pptx",
+   "word": "files/chapter-1/1.4-standard-form-worksheet.docx",
+   "pdf": "files/chapter-1/1.4-standard-form-worksheet.pdf"
+  }
+ },
+ {
+  "code": "1.5",
+  "chapter": 1,
+  "section": 5,
+  "title": "Right-angled Trigonometry",
+  "files": {
+   "slides": "files/chapter-1/1.5-right-angled-trigonometry-slides.pptx",
+   "word": "files/chapter-1/1.5-right-angled-trigonometry-worksheet.docx",
+   "pdf": "files/chapter-1/1.5-right-angled-trigonometry-worksheet.pdf"
+  }
+ },
+ {
+  "code": "1.6",
+  "chapter": 1,
+  "section": 6,
+  "title": "Angles of Elevation and Depression",
+  "files": {
+   "slides": "files/chapter-1/1.6-angles-of-elevation-and-depression-slides.pptx",
+   "word": "files/chapter-1/1.6-angles-of-elevation-and-depression-worksheet.docx",
+   "pdf": "files/chapter-1/1.6-angles-of-elevation-and-depression-worksheet.pdf"
+  }
+ },
+ {
+  "code": "2.1",
+  "chapter": 2,
+  "section": 1,
+  "title": "The Sine Rule and the Cosine Rule",
+  "files": {
+   "slides": "files/chapter-2/2.1-the-sine-rule-and-the-cosine-rule-slides.pptx",
+   "word": "files/chapter-2/2.1-the-sine-rule-and-the-cosine-rule-worksheet.docx",
+   "pdf": "files/chapter-2/2.1-the-sine-rule-and-the-cosine-rule-worksheet.pdf"
+  }
+ },
+ {
+  "code": "2.2",
+  "chapter": 2,
+  "section": 2,
+  "title": "Area of a Triangle, Arcs and Sectors",
+  "files": {
+   "slides": "files/chapter-2/2.2-area-of-a-triangle-arcs-and-sectors-slides.pptx",
+   "word": "files/chapter-2/2.2-area-of-a-triangle-arcs-and-sectors-worksheet.docx",
+   "pdf": "files/chapter-2/2.2-area-of-a-triangle-arcs-and-sectors-worksheet.pdf"
+  }
+ },
+ {
+  "code": "2.3",
+  "chapter": 2,
+  "section": 3,
+  "title": "3D Geometry - Solids, Surface Area and Volume",
+  "files": {
+   "slides": "files/chapter-2/2.3-3d-geometry-solids-surface-area-and-volume-slides.pptx",
+   "word": "files/chapter-2/2.3-3d-geometry-solids-surface-area-and-volume-worksheet.docx",
+   "pdf": "files/chapter-2/2.3-3d-geometry-solids-surface-area-and-volume-worksheet.pdf"
+  }
+ }
+]
