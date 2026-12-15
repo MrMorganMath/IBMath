@@ -117,7 +117,7 @@ function route() {
       const items = tr.filter(i => i.topic === k);
       return `<div><h3 style="display:flex;align-items:center;gap:10px"><span class="pill" style="--tint:${tint}">${esc(name)}</span></h3>${linkList(items, 'Review questions coming soon.')}</div>`;
     }).join('');
-    view.innerHTML = `<h2>Additional Resources</h2><h2 id="topic-review" style="font-size:22px">Topic Review Questions</h2><p class="muted">Mixed review questions for each IB topic, with answers.</p><div class="cols">${topics}</div><h2 style="font-size:22px;margin-top:28px">Other resources</h2>${linkList(res.additional, 'More resources are coming soon.')}`;
+    view.innerHTML = `<h2>Additional Resources</h2><h2 id="topic-review" style="font-size:22px">Topic Review Questions</h2><p class="muted">Question booklets for each IB topic.</p><div class="cols">${topics}</div><h2 style="font-size:22px;margin-top:28px">Other resources</h2>${linkList(res.additional, 'More resources are coming soon.')}`;
     return;
   }
   renderLessons();
