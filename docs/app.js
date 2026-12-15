@@ -110,7 +110,12 @@ function route() {
   document.querySelectorAll('.tabs a').forEach(a => a.dataset.tab === tab ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
   const m = h.match(/^chapter-(\d+)$/);
   if (m) return renderChapter(+m[1]);
-  if (tab === 'ia') { view.innerHTML = `<h2>Internal Assessment</h2><p>Guides, timelines and examples for your IA (mathematical exploration).</p>${linkList(res.ia, 'IA resources are coming soon.')}`; return; }
+  if (tab === 'ia') {
+    const samples = res.sampleIAs || [];
+    const sHTML = samples.length ? `<div class="list">${samples.map(x => `<div class="item"><span class="title">${esc(x.title)}${x.note ? `<br><span class="muted">${esc(x.note)}</span>` : ''}</span><div class="btns">${(x.files || []).map((f, k) => `<a class="btn${k ? '' : ' solid'}" href="${esc(f.url)}" target="_blank" rel="noopener">${esc(f.label)}</a>`).join('')}</div></div>`).join('')}</div>` : '<div class="list"><div class="empty">Sample IAs are coming soon.</div></div>';
+    view.innerHTML = `<h2>Internal Assessment</h2><p>Guides, timelines and examples for your IA (mathematical exploration).</p><h2 style="font-size:22px">Sample IAs</h2>${sHTML}<h2 style="font-size:22px;margin-top:28px">IA guides</h2>${linkList(res.ia, 'IA guides are coming soon.')}`;
+    return;
+  }
   if (tab === 'resources') {
     const tr = res.topicReview || [];
     const topics = Object.entries(TOPICS).map(([k, [name, col, tint]]) => {
