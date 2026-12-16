@@ -77,7 +77,7 @@ function recentHTML() {
       : `<div class="empty">${p === 0 ? 'No lessons marked in the last 2 weeks.' : 'No lessons in this period.'}</div>`;
   }
   if (level < PERIODS.length - 1) html += `<div class="more"><button id="more">${level === 0 ? 'See before' : 'See more'}</button></div>`;
-  return `<div class="row"><h2>Taught in the last 2 weeks</h2><div class="seg" role="group" aria-label="Grade">${[11, 12].map(g => `<button data-g="${g}" aria-pressed="${g === grade}">Grade ${g}</button>`).join('')}</div></div><div class="list" id="recent">${html}</div>`;
+  return `<div class="row"><h2>Content Covered</h2><div class="seg" role="group" aria-label="Grade">${[11, 12].map(g => `<button data-g="${g}" aria-pressed="${g === grade}">Grade ${g}</button>`).join('')}</div></div><div class="list" id="recent">${html}</div>`;
 }
 
 function renderLessons() {
