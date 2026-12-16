@@ -269,5 +269,27 @@
    "title": "Mathematics: applications and interpretation subject guide",
    "url": "files/essentials/math-ai-subject-guide.pdf"
   }
+ ],
+ "usefulLinks": [
+  {
+   "title": "IB Math Master: AI SL Revision Notes",
+   "note": "Revision notes for every topic in the AI SL course.",
+   "url": "https://ibmathmaster.com/ib-math-ai-sl/revision-notes/"
+  },
+  {
+   "title": "Full Marks Education: IB Maths IA Topic Ideas",
+   "note": "Ideas and inspiration for choosing your Internal Assessment topic.",
+   "url": "https://www.fullmarkseducation.com/teaching-strategies/ib-maths-ia-topic-ideas"
+  },
+  {
+   "title": "Revision Village",
+   "note": "Questionbank, practice exams and video solutions for IB Maths.",
+   "url": "https://www.revisionvillage.com/"
+  },
+  {
+   "title": "Mr Flynn IB",
+   "note": "Video lessons and practice for IB Maths topics.",
+   "url": "https://www.mrflynnib.com/"
+  }
  ]
 }

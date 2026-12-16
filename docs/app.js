@@ -106,7 +106,7 @@ function renderChapter(n) {
 
 function route() {
   const h = location.hash.slice(1) || 'lessons';
-  const tab = h === 'ia' ? 'ia' : h === 'essentials' ? 'essentials' : (h === 'resources' || h === 'topic-review') ? 'resources' : 'lessons';
+  const tab = h === 'ia' ? 'ia' : h === 'essentials' ? 'essentials' : (h === 'resources' || h === 'topic-review' || h === 'useful-links') ? 'resources' : 'lessons';
   document.querySelectorAll('.tabs a').forEach(a => a.dataset.tab === tab ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
   const m = h.match(/^chapter-(\d+)$/);
   if (m) return renderChapter(+m[1]);
@@ -126,9 +126,15 @@ function route() {
     view.innerHTML = `<a class="back" href="#resources">← Additional Resources</a><h2 style="font-size:clamp(28px,4vw,40px)">Topic Review Questions</h2><p class="muted">Question booklets for each IB topic, with solutions.</p><div class="cols">${topics}</div>`;
     return;
   }
+  if (h === 'useful-links') {
+    const ul = res.usefulLinks || [];
+    const list = ul.length ? `<div class="list">${ul.map(i => `<div class="item"><span class="title">${esc(i.title)}${i.note ? `<br><span class="muted">${esc(i.note)}</span>` : ''}</span><div class="btns"><a class="btn solid" href="${esc(i.url)}" target="_blank" rel="noopener">Visit site</a></div></div>`).join('')}</div>` : '<div class="list"><div class="empty">Useful links are coming soon.</div></div>';
+    view.innerHTML = `<a class="back" href="#resources">← Additional Resources</a><h2 style="font-size:clamp(28px,4vw,40px)">Useful Links</h2><p class="muted">Other websites that are helpful for IB Maths AI SL. Each link opens in a new tab.</p>${list}`;
+    return;
+  }
   if (tab === 'resources') {
     const n = (res.topicReview || []).length;
-    view.innerHTML = `<h2>Additional Resources</h2><a class="tile" href="#topic-review" target="_blank" rel="noopener" style="--c:#0b4f9c;max-width:520px;margin-bottom:28px"><span class="t">Topic Review Questions</span><span class="s">${n} question booklets, most with solutions, grouped by IB topic. Opens in a new tab.</span></a><h2 style="font-size:22px">Other resources</h2>${linkList(res.additional, 'More resources are coming soon.')}`;
+    view.innerHTML = `<h2>Additional Resources</h2><a class="tile" href="#topic-review" target="_blank" rel="noopener" style="--c:#0b4f9c;max-width:520px;margin-bottom:28px"><span class="t">Topic Review Questions</span><span class="s">${n} question booklets, most with solutions, grouped by IB topic. Opens in a new tab.</span></a><a class="tile" href="#useful-links" target="_blank" rel="noopener" style="--c:#0b4f9c;max-width:520px;margin-bottom:28px"><span class="t">Useful Links</span><span class="s">${(res.usefulLinks || []).length} websites for revision notes, practice questions and IA ideas. Opens in a new tab.</span></a><h2 style="font-size:22px">Other resources</h2>${linkList(res.additional, 'More resources are coming soon.')}`;
     return;
   }
   renderLessons();
