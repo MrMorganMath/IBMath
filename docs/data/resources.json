@@ -244,5 +244,14 @@
   }
  ],
  "sampleIAs": [],
- "essentials": []
+ "essentials": [
+  {
+   "title": "Math AI SL formula booklet",
+   "url": "files/essentials/math-ai-sl-formula-booklet.pdf"
+  },
+  {
+   "title": "Mathematics: applications and interpretation subject guide",
+   "url": "files/essentials/math-ai-subject-guide.pdf"
+  }
+ ]
 }
