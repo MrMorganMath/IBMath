@@ -2,23 +2,7 @@
  "quizzes": [],
  "revision": [],
  "ia": [],
- "additional": [
-  {
-   "title": "IB Maths IA topic ideas",
-   "note": "Full Marks Education: ideas to help you choose an Internal Assessment topic.",
-   "url": "https://www.fullmarkseducation.com/teaching-strategies/ib-maths-ia-topic-ideas"
-  },
-  {
-   "title": "Revision Village",
-   "note": "IB Maths practice questions, past-paper style exams and video solutions.",
-   "url": "https://www.revisionvillage.com/"
-  },
-  {
-   "title": "Mr Flynn IB",
-   "note": "IB Maths revision videos and resources.",
-   "url": "https://www.mrflynnib.com/"
-  }
- ],
+ "additional": [],
  "topicReview": [
   {
    "topic": "num",
