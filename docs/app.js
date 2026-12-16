@@ -69,9 +69,12 @@ function recentHTML() {
     const age = (today - t.date) / 864e5;
     return { ...t, p: PERIODS.findIndex(p => age < p.days), l: lessons.find(l => l.code === t.code) || { code: t.code, title: '' } };
   });
-  let html = '';
+  const upcoming = items.filter(i => i.date > today).reverse();
+  const past = items.filter(i => i.date <= today);
+  const tmr = new Date(today); tmr.setDate(tmr.getDate() + 1);
+  let html = upcoming.map(i => `<div class="item" style="background:#fff8ef"><span class="date">${esc(fmt(i.date))}</span><span class="code">${esc(i.code)}</span><span class="title">${esc(i.l.title)}</span><span class="tag" style="background:#0b4f9c;color:#fff">${+i.date === +tmr ? 'Tomorrow' : 'Up next'}</span>${fileButtons(i.l)}</div>`).join('');
   for (let p = 0; p <= level; p++) {
-    const its = items.filter(i => i.p === p);
+    const its = past.filter(i => i.p === p);
     if (p > 0) html += `<div class="head">${PERIODS[p].label}</div>`;
     html += its.length ? its.map((i, k) => `<div class="item"><span class="date">${esc(fmt(i.date))}</span><span class="code">${esc(i.code)}</span><span class="title">${esc(i.l.title)}</span>${p === 0 && k === 0 ? '<span class="tag">Latest</span>' : ''}${fileButtons(i.l)}</div>`).join('')
       : `<div class="empty">${p === 0 ? 'No lessons marked in the last 2 weeks.' : 'No lessons in this period.'}</div>`;
