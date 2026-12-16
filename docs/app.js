@@ -90,7 +90,7 @@ function renderLessons() {
 }
 
 function linkList(items, emptyText) {
-  return items && items.length ? `<div class="list">${items.map(i => `<div class="item"><span class="title">${esc(i.title)}</span><div class="btns"><a class="btn" href="${esc(i.url)}" target="_blank" rel="noopener">Open</a></div></div>`).join('')}</div>` : `<div class="list"><div class="empty">${emptyText}</div></div>`;
+  return items && items.length ? `<div class="list">${items.map(i => `<div class="item"><span class="title">${esc(i.title)}${i.note ? `<br><span class="muted" style="font-weight:400">${esc(i.note)}</span>` : ''}</span><div class="btns"><a class="btn" href="${esc(i.url)}" target="_blank" rel="noopener">Open</a></div></div>`).join('')}</div>` : `<div class="list"><div class="empty">${emptyText}</div></div>`;
 }
 
 function renderChapter(n) {
