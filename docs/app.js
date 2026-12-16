@@ -120,7 +120,7 @@ function route() {
     const tr = res.topicReview || [];
     const topics = Object.entries(TOPICS).map(([k, [name, col, tint]]) => {
       const items = tr.filter(i => i.topic === k);
-      return `<div><h3 style="display:flex;align-items:center;gap:10px"><span class="pill" style="--tint:${tint}">${esc(name)}</span></h3>${linkList(items, 'Review questions coming soon.')}</div>`;
+      return `<div><h3 style="display:flex;align-items:center;gap:10px"><span class="pill" style="--tint:${tint}">${esc(name)}</span></h3>${items.length ? `<div class="list">${items.map(i => `<div class="item"><span class="title">${esc(i.title)}</span><div class="btns"><a class="btn solid" href="${esc(i.url)}" target="_blank" rel="noopener">Questions</a>${i.solutions ? `<a class="btn" href="${esc(i.solutions)}" target="_blank" rel="noopener">Solutions</a>` : ''}</div></div>`).join('')}</div>` : '<div class="list"><div class="empty">Review questions coming soon.</div></div>'}</div>`;
     }).join('');
     view.innerHTML = `<h2>Additional Resources</h2><h2 id="topic-review" style="font-size:22px">Topic Review Questions</h2><p class="muted">Question booklets for each IB topic.</p><div class="cols">${topics}</div><h2 style="font-size:22px;margin-top:28px">Other resources</h2>${linkList(res.additional, 'More resources are coming soon.')}`;
     return;
