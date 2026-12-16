@@ -106,7 +106,7 @@ function renderChapter(n) {
 
 function route() {
   const h = location.hash.slice(1) || 'lessons';
-  const tab = h === 'ia' ? 'ia' : h === 'resources' ? 'resources' : 'lessons';
+  const tab = h === 'ia' ? 'ia' : (h === 'resources' || h === 'topic-review') ? 'resources' : 'lessons';
   document.querySelectorAll('.tabs a').forEach(a => a.dataset.tab === tab ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
   const m = h.match(/^chapter-(\d+)$/);
   if (m) return renderChapter(+m[1]);
@@ -116,13 +116,18 @@ function route() {
     view.innerHTML = `<h2>Internal Assessment</h2><p>Guides, timelines and examples for your IA (mathematical exploration).</p><h2 style="font-size:22px">Sample IAs</h2>${sHTML}<h2 style="font-size:22px;margin-top:28px">IA guides</h2>${linkList(res.ia, 'IA guides are coming soon.')}`;
     return;
   }
-  if (tab === 'resources') {
+  if (h === 'topic-review') {
     const tr = res.topicReview || [];
     const topics = Object.entries(TOPICS).map(([k, [name, col, tint]]) => {
       const items = tr.filter(i => i.topic === k);
       return `<div><h3 style="display:flex;align-items:center;gap:10px"><span class="pill" style="--tint:${tint}">${esc(name)}</span></h3>${items.length ? `<div class="list">${items.map(i => `<div class="item"><span class="title">${esc(i.title)}</span><div class="btns"><a class="btn solid" href="${esc(i.url)}" target="_blank" rel="noopener">Questions</a>${i.solutions ? `<a class="btn" href="${esc(i.solutions)}" target="_blank" rel="noopener">Solutions</a>` : ''}</div></div>`).join('')}</div>` : '<div class="list"><div class="empty">Review questions coming soon.</div></div>'}</div>`;
     }).join('');
-    view.innerHTML = `<h2>Additional Resources</h2><h2 id="topic-review" style="font-size:22px">Topic Review Questions</h2><p class="muted">Question booklets for each IB topic.</p><div class="cols">${topics}</div><h2 style="font-size:22px;margin-top:28px">Other resources</h2>${linkList(res.additional, 'More resources are coming soon.')}`;
+    view.innerHTML = `<a class="back" href="#resources">← Additional Resources</a><h2 style="font-size:clamp(28px,4vw,40px)">Topic Review Questions</h2><p class="muted">Question booklets for each IB topic, with solutions.</p><div class="cols">${topics}</div>`;
+    return;
+  }
+  if (tab === 'resources') {
+    const n = (res.topicReview || []).length;
+    view.innerHTML = `<h2>Additional Resources</h2><a class="tile" href="#topic-review" target="_blank" rel="noopener" style="--c:#0b4f9c;max-width:520px;margin-bottom:28px"><span class="t">Topic Review Questions</span><span class="s">${n} question booklets, most with solutions, grouped by IB topic. Opens in a new tab.</span></a><h2 style="font-size:22px">Other resources</h2>${linkList(res.additional, 'More resources are coming soon.')}`;
     return;
   }
   renderLessons();
