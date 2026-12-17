@@ -89,7 +89,9 @@ function renderLessons() {
     const n = lessons.filter(l => l.chapter === c.n).length;
     return `<a class="tile" href="#chapter-${c.n}" style="--c:${col};--tint:${tint}"><span class="top-row"><span class="n">${c.n}</span><span class="pill">${esc(name)}</span></span><span class="t">${esc(c.title)}</span><span class="s">${n ? `${n} lesson${n > 1 ? 's' : ''}` : 'Coming soon'} · Quiz · Revision</span></a>`;
   }).join('');
-  view.innerHTML = recentHTML() + `<h2>All chapters</h2><div class="tiles">${tiles}</div>`;
+  const tests = res.tests || [];
+  const testCol = g => { const its = tests.filter(t => t.grade === g); return `<div><h3>Grade ${g}</h3><div class="list">${its.length ? its.map(t => `<div class="item"><span class="title">${esc(t.title)}</span><div class="btns"><a class="btn solid" href="${esc(t.url)}" target="_blank" rel="noopener">Test</a>${t.solutions ? `<a class="btn" href="${esc(t.solutions)}" target="_blank" rel="noopener">Solutions</a>` : ''}</div></div>`).join('') : '<div class="empty">Coming soon.</div>'}</div></div>`; };
+  view.innerHTML = recentHTML() + `<h2 id="tests">Previous Tests and Solutions</h2><div class="cols" style="margin-bottom:28px">${testCol(11)}${testCol(12)}</div><h2>All chapters</h2><div class="tiles">${tiles}</div>`;
 }
 
 function linkList(items, emptyText) {
