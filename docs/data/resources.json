@@ -282,6 +282,12 @@
       "title": "Trigonometry and Descriptive Statistics Test",
       "url": "files/tests/grade-11/trig-descriptive-stats-test.pdf",
       "solutions": "files/tests/grade-11/trig-descriptive-stats-markscheme.pdf"
+    },
+    {
+      "grade": 11,
+      "title": "Scientific Notation and Indices",
+      "url": "files/tests/grade-11/scientific-notation-indices-test.pdf",
+      "solutions": "files/tests/grade-11/scientific-notation-indices-solutions.pdf"
     }
   ]
 }
