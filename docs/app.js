@@ -89,9 +89,7 @@ function renderLessons() {
     const n = lessons.filter(l => l.chapter === c.n).length;
     return `<a class="tile" href="#chapter-${c.n}" style="--c:${col};--tint:${tint}"><span class="top-row"><span class="n">${c.n}</span><span class="pill">${esc(name)}</span></span><span class="t">${esc(c.title)}</span><span class="s">${n ? `${n} lesson${n > 1 ? 's' : ''}` : 'Coming soon'} · Quiz · Revision</span></a>`;
   }).join('');
-  const tests = res.tests || [];
-  const testCol = g => { const its = tests.filter(t => t.grade === g); return `<div><h3>Grade ${g}</h3><div class="list">${its.length ? its.map(t => `<div class="item"><span class="title">${esc(t.title)}</span><div class="btns"><a class="btn solid" href="${esc(t.url)}" target="_blank" rel="noopener">Test</a>${t.solutions ? `<a class="btn" href="${esc(t.solutions)}" target="_blank" rel="noopener">Solutions</a>` : ''}</div></div>`).join('') : '<div class="empty">Coming soon.</div>'}</div></div>`; };
-  view.innerHTML = recentHTML() + `<h2 id="tests">Previous Tests and Solutions</h2><div class="cols" style="margin-bottom:28px">${testCol(11)}${testCol(12)}</div><h2>All chapters</h2><div class="tiles">${tiles}</div>`;
+  view.innerHTML = recentHTML() + `<h2>All chapters</h2><div class="tiles">${tiles}</div>`;
 }
 
 function linkList(items, emptyText) {
@@ -111,7 +109,7 @@ function renderChapter(n) {
 
 function route() {
   const h = location.hash.slice(1) || 'lessons';
-  const tab = h === 'ia' ? 'ia' : h === 'essentials' ? 'essentials' : (h === 'resources' || h === 'topic-review' || h === 'useful-links') ? 'resources' : 'lessons';
+  const tab = h === 'ia' ? 'ia' : h === 'essentials' ? 'essentials' : (h === 'resources' || h === 'topic-review' || h === 'useful-links' || h === 'tests') ? 'resources' : 'lessons';
   document.querySelectorAll('.tabs a').forEach(a => a.dataset.tab === tab ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
   const m = h.match(/^chapter-(\d+)$/);
   if (m) return renderChapter(+m[1]);
@@ -131,6 +129,12 @@ function route() {
     view.innerHTML = `<a class="back" href="#resources">← Additional Resources</a><h2 style="font-size:clamp(28px,4vw,40px)">Topic Review Questions</h2><p class="muted">Question booklets for each IB topic, with solutions.</p><div class="cols">${topics}</div>`;
     return;
   }
+  if (h === 'tests') {
+  const tests = res.tests || [];
+  const testCol = g => { const its = tests.filter(t => t.grade === g); return `<div><h3>Grade ${g}</h3><div class="list">${its.length ? its.map(t => `<div class="item"><span class="title">${esc(t.title)}</span><div class="btns"><a class="btn solid" href="${esc(t.url)}" target="_blank" rel="noopener">Test</a>${t.solutions ? `<a class="btn" href="${esc(t.solutions)}" target="_blank" rel="noopener">Solutions</a>` : ''}</div></div>`).join('') : '<div class="empty">Coming soon.</div>'}</div></div>`; };
+    view.innerHTML = `<a class="back" href="#resources">← Additional Resources</a><h2 style="font-size:clamp(28px,4vw,40px)">Previous Tests and Solutions</h2><div class="cols">${testCol(11)}${testCol(12)}</div>`;
+    return;
+  }
   if (h === 'useful-links') {
     const ul = res.usefulLinks || [];
     const list = ul.length ? `<div class="list">${ul.map(i => `<div class="item"><span class="title">${esc(i.title)}${i.note ? `<br><span class="muted">${esc(i.note)}</span>` : ''}</span><div class="btns"><a class="btn solid" href="${esc(i.url)}" target="_blank" rel="noopener">Visit site</a></div></div>`).join('')}</div>` : '<div class="list"><div class="empty">Useful links are coming soon.</div></div>';
@@ -139,7 +143,7 @@ function route() {
   }
   if (tab === 'resources') {
     const n = (res.topicReview || []).length;
-    view.innerHTML = `<h2>Additional Resources</h2><a class="tile" href="#topic-review" target="_blank" rel="noopener" style="--c:#0b4f9c;max-width:520px;margin-bottom:28px"><span class="t">Topic Review Questions</span><span class="s">${n} question booklets, most with solutions, grouped by IB topic. Opens in a new tab.</span></a><a class="tile" href="#useful-links" target="_blank" rel="noopener" style="--c:#0b4f9c;max-width:520px;margin-bottom:28px"><span class="t">Useful Links</span><span class="s">${(res.usefulLinks || []).length} websites for revision notes, practice questions and IA ideas. Opens in a new tab.</span></a><h2 style="font-size:22px">Other resources</h2>${linkList(res.additional, 'More resources are coming soon.')}`;
+    view.innerHTML = `<h2>Additional Resources</h2><a class="tile" href="#topic-review" target="_blank" rel="noopener" style="--c:#0b4f9c;max-width:520px;margin-bottom:28px"><span class="t">Topic Review Questions</span><span class="s">${n} question booklets, most with solutions, grouped by IB topic. Opens in a new tab.</span></a><a class="tile" href="#useful-links" target="_blank" rel="noopener" style="--c:#0b4f9c;max-width:520px;margin-bottom:28px"><span class="t">Useful Links</span><span class="s">${(res.usefulLinks || []).length} websites for revision notes, practice questions and IA ideas. Opens in a new tab.</span></a><a class="tile" href="#tests" target="_blank" rel="noopener" style="--c:#0b4f9c;max-width:520px;margin-bottom:28px"><span class="t">Previous Tests and Solutions</span><span class="s">Past tests with solutions for Grade 11 and Grade 12. Opens in a new tab.</span></a><h2 style="font-size:22px">Other resources</h2>${linkList(res.additional, 'More resources are coming soon.')}`;
     return;
   }
   renderLessons();
