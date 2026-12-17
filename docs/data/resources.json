@@ -300,6 +300,12 @@
       "title": "Geometric Sequences and Modelling (Paper 1)",
       "url": "files/tests/grade-12/geometric-sequences-modelling-test.pdf",
       "solutions": "files/tests/grade-12/geometric-sequences-modelling-markscheme.pdf"
+    },
+    {
+      "grade": 12,
+      "title": "Polynomial Modelling Quiz",
+      "url": "files/tests/grade-12/polynomial-modelling-quiz.pdf",
+      "solutions": "files/tests/grade-12/polynomial-modelling-quiz-markscheme.pdf"
     }
   ]
 }
