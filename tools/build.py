@@ -10,6 +10,8 @@ src, site = Path(sys.argv[1]), Path(sys.argv[2])
 pat = re.compile(r'^(\d+)\.(\d+) (.+) - (Slides|Worksheet)\.(pptx|pdf|docx)$')
 kinds = {('Slides', 'pptx'): 'slides', ('Worksheet', 'pdf'): 'pdf', ('Worksheet', 'docx'): 'word'}
 lessons = {}
+_old = site / 'data' / 'lessons.json'
+custom_codes = {l['code'] for l in json.loads(_old.read_text()) if l.get('custom')} if _old.exists() else set()
 out_root = site / 'files'
 for f in sorted(src.glob('chapter-*/*')):
     m = pat.match(f.name)
@@ -21,10 +23,18 @@ for f in sorted(src.glob('chapter-*/*')):
     name = f'{code}-{slug}-{part.lower()}.{ext}'
     dest = out_root / f'chapter-{ch}' / name
     dest.parent.mkdir(parents=True, exist_ok=True)
+    if code in custom_codes:
+        continue
     if not dest.exists() or dest.stat().st_size != f.stat().st_size:
         shutil.copyfile(f, dest)
     l = lessons.setdefault(code, {'code': code, 'chapter': int(ch), 'section': int(sec), 'title': title, 'files': {}})
     l['files'][kinds[(part, ext)]] = f'files/chapter-{ch}/{name}'
+# Lessons marked "custom" in the existing lessons.json keep their hand-supplied files.
+old = site / 'data' / 'lessons.json'
+custom = {l['code']: l for l in json.loads(old.read_text())} if old.exists() else {}
+for code, l in custom.items():
+    if l.get('custom'):
+        lessons[code] = l
 links_file = site / 'data' / 'google-slides.json'
 links = json.loads(links_file.read_text()) if links_file.exists() else {}
 for code, url in links.items():
