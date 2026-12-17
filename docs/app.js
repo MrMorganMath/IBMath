@@ -59,7 +59,7 @@ async function loadTaught() {
 
 function fileButtons(l) {
   const f = l.files || {};
-  return `<div class="btns">${f.googleSlides ? `<a class="btn solid" href="${esc(f.googleSlides)}" target="_blank" rel="noopener">Slides</a>` : f.slides ? `<a class="btn solid" href="${esc(f.slides)}" download>Slides</a>` : ''}${f.pdf ? `<a class="btn" href="${esc(f.pdf)}" target="_blank" rel="noopener">Worksheet PDF</a>` : ''}${f.word ? `<a class="btn plain" href="${esc(f.word)}" download>Word</a>` : ''}</div>`;
+  return `<div class="btns">${f.googleSlides ? `<a class="btn solid" href="${esc(f.googleSlides)}" target="_blank" rel="noopener">Slides</a>` : f.slides ? `<a class="btn solid" href="${esc(f.slides)}" download>Slides</a>` : ''}${f.pdf ? `<a class="btn" href="${esc(f.pdf)}" target="_blank" rel="noopener">Worksheet PDF</a>` : ''}${f.word ? `<a class="btn plain" href="${esc(f.word)}" download>Word</a>` : ''}${f.solutions ? `<a class="btn" href="${esc(f.solutions)}" target="_blank" rel="noopener">Solutions</a>` : ''}</div>`;
 }
 const fmt = d => d.toLocaleDateString('en-GB', { weekday: 'short', day: 'numeric', month: 'short', ...(d.getFullYear() !== new Date().getFullYear() ? { year: 'numeric' } : {}) });
 
