@@ -288,6 +288,12 @@
       "title": "Scientific Notation and Indices",
       "url": "files/tests/grade-11/scientific-notation-indices-test.pdf",
       "solutions": "files/tests/grade-11/scientific-notation-indices-solutions.pdf"
+    },
+    {
+      "grade": 11,
+      "title": "Trigonometry",
+      "url": "files/tests/grade-11/trigonometry-test-b.pdf",
+      "solutions": "files/tests/grade-11/trigonometry-test-b-markscheme.pdf"
     }
   ]
 }
